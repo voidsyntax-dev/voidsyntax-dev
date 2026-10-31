@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="60" viewBox="0 0 820 60">
+  <style>
+    text {
+      font-family: 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 22px;
+      font-weight: 700;
+      fill: #2DD4BF;
+    }
+    .r1 { animation: w1 12s steps(20) infinite; }
+    .r2 { animation: w2 12s steps(20) infinite; }
+    .r3 { animation: w3 12s steps(20) infinite; }
+    .k1 { animation: k1 12s steps(20) infinite; }
+    .k2 { animation: k2 12s steps(20) infinite; }
+    .k3 { animation: k3 12s steps(20) infinite; }
+    .blink { animation: blink 0.8s steps(1) infinite; }
+
+    @keyframes w1 { 0% {width:0} 11.67% {width:545px} 21.67% {width:545px} 30% {width:0} 100% {width:0} }
+    @keyframes w2 { 0% {width:0} 33.33% {width:0} 45% {width:556px} 55% {width:556px} 63.33% {width:0} 100% {width:0} }
+    @keyframes w3 { 0% {width:0} 66.67% {width:0} 78.33% {width:424px} 88.33% {width:424px} 96.67% {width:0} 100% {width:0} }
+
+    @keyframes k1 { 0% {transform:translateX(0px);opacity:1} 11.67% {transform:translateX(545px);opacity:1} 21.67% {transform:translateX(545px);opacity:1} 30% {transform:translateX(0px);opacity:0} 100% {transform:translateX(0px);opacity:0} }
+    @keyframes k2 { 0% {transform:translateX(0px);opacity:0} 33.33% {transform:translateX(0px);opacity:0} 45% {transform:translateX(556px);opacity:1} 55% {transform:translateX(556px);opacity:1} 63.33% {transform:translateX(0px);opacity:0} 100% {transform:translateX(0px);opacity:0} }
+    @keyframes k3 { 0% {transform:translateX(0px);opacity:0} 66.67% {transform:translateX(0px);opacity:0} 78.33% {transform:translateX(424px);opacity:1} 88.33% {transform:translateX(424px);opacity:1} 96.67% {transform:translateX(0px);opacity:0} 100% {transform:translateX(0px);opacity:0} }
+
+    @keyframes blink { 0% {opacity:1} 50% {opacity:0} }
+  </style>
+
+  <defs>
+    <clipPath id="c1"><rect class="r1" x="20" y="0" width="0" height="60"/></clipPath>
+    <clipPath id="c2"><rect class="r2" x="20" y="0" width="0" height="60"/></clipPath>
+    <clipPath id="c3"><rect class="r3" x="20" y="0" width="0" height="60"/></clipPath>
+  </defs>
+
+  <text x="20" y="38" clip-path="url(#c1)">Chemical Engineering | Process Simulation</text>
+  <text x="20" y="38" clip-path="url(#c2)">Aspen HYSYS &amp; Aspen Plus | Refinery Plants</text>
+  <text x="20" y="38" clip-path="url(#c3)">Machine Learning on Process Data</text>
+
+  <g class="k1"><rect class="blink" x="20" y="19" width="3" height="26" fill="#2DD4BF"/></g>
+  <g class="k2"><rect class="blink" x="20" y="19" width="3" height="26" fill="#2DD4BF"/></g>
+  <g class="k3"><rect class="blink" x="20" y="19" width="3" height="26" fill="#2DD4BF"/></g>
+</svg>
