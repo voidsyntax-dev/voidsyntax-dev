@@ -212,11 +212,14 @@ PPO agent that lands at the centre of the pad.
 <div align="center">
 
 ## 📊 GitHub Stats
+<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=voidsyntax-dev&show_icons=true&theme=transparent&hide_border=true&title_color=2DD4BF&icon_color=0ea5e9&text_color=ffffff&border_radius=12&include_all_commits=true" height="165"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=voidsyntax-dev&layout=compact&theme=transparent&hide_border=true&title_color=2DD4BF&text_color=ffffff&border_radius=12&langs_count=8" height="165"/>
+<img src="https://streak-stats.demolab.com?user=voidsyntax-dev&theme=transparent&hide_border=true&background=00000000&ring=2DD4BF&fire=0ea5e9&currStreakLabel=ffffff&sideLabels=aaaaaa&border_radius=12" width="65%" alt="GitHub streak" />
 
+<br/><br/>
+<img src="https://ghchart.rshah.org/39D353/voidsyntax-dev" alt="Activity graph" />
+
+</div>
 <br/><br/>
 
 ## 🤝 Let's Connect
