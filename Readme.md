@@ -8,30 +8,16 @@
 
 <br/><br/>
 
-![](https://img.shields.io/badge/⚗️_Chemical_Engineer-111111?style=for-the-badge&labelColor=0f172a&color=2DD4BF)
-![](https://img.shields.io/badge/🛢️_Process_Simulation-111111?style=for-the-badge&labelColor=0f172a&color=0ea5e9)
-![](https://img.shields.io/badge/🤖_ML_for_Process_Operations-111111?style=for-the-badge&labelColor=0f172a&color=22c55e)
-![](https://img.shields.io/badge/🟢_Open_to_Internships_2027-111111?style=for-the-badge&labelColor=0f172a&color=10B981)
+### B.Tech Chemical Engineering · NIT Calicut
 
-<br/>
+Class of 2028 &nbsp;·&nbsp; **CGPA 8.83/10** &nbsp;·&nbsp; Open to 2027 internships
 
-![](https://img.shields.io/badge/NIT_Calicut-1E3A8A?style=flat-square&labelColor=0f172a)
-![](https://img.shields.io/badge/Class_of_2028-10B981?style=flat-square&labelColor=064E3B)
-![](https://img.shields.io/badge/CGPA_8.78%2F10-F59E0B?style=flat-square&labelColor=78350F)
-![](https://img.shields.io/badge/anantmukherjee.che%40gmail.com-EA4335?style=flat-square&labelColor=111111)
-
-<br/>
-
-[![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:anantmukherjee.che@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000)](https://www.linkedin.com/in/anant-mukherjee-954b27367/)
-[![Portfolio](https://img.shields.io/badge/🌐_ML_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio/)
-[![Process Portfolio](https://img.shields.io/badge/🏭_Process_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio-process/)
-[![Resume](https://img.shields.io/badge/📄_Resume-0ea5e9?style=for-the-badge&labelColor=000)](https://voidsyntax-dev.github.io/portfolio/resume.pdf)
+[**Portfolio**](https://voidsyntax-dev.github.io/portfolio/) &nbsp;·&nbsp; [**Process Portfolio**](https://voidsyntax-dev.github.io/portfolio-process/) &nbsp;·&nbsp; [**Resume**](https://voidsyntax-dev.github.io/portfolio/resume.pdf) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/anant-mukherjee-954b27367/) &nbsp;·&nbsp; [**Email**](mailto:anantmukherjee.che@gmail.com)
 
 </div>
 
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 ## ⚗️ About Me
 
@@ -41,7 +27,7 @@ class AnantMukherjee:
         self.name       = "Anant Mukherjee"
         self.degree     = "B.Tech, Chemical Engineering · NIT Calicut"
         self.grad_year  = 2028
-        self.cgpa       = 8.78
+        self.cgpa       = 8.83
         self.focus      = ["Refinery & Process Simulation", "Heat Integration",
                            "Soft Sensing", "RL Process Control", "Fault Detection"]
         self.internships = ["Reliance Industries (Naphtha Cracker)", "IOCL (Refinery)",
@@ -54,7 +40,7 @@ class AnantMukherjee:
 
 I'm a chemical engineering undergraduate at NIT Calicut. I build machine learning for process and plant operations, from soft sensors and reinforcement-learning control to fault detection, backed by refinery simulation and Python-built design tools.
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 ## 🏭 Industry Experience
 
@@ -87,7 +73,7 @@ I'm a chemical engineering undergraduate at NIT Calicut. I build machine learnin
 
 - Analyzed end-to-end production of aqueous **choline chloride**: raw material handling, concentration-based processing, storage and product routing in a continuous plant.
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 <h2 align="center">🧪 Featured Projects</h2>
 
@@ -198,7 +184,7 @@ Alkali-catalysed transesterification plant with methanol recovery.
 </tr>
 </table>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 ## 🚀 More Builds
 
@@ -216,7 +202,7 @@ Alkali-catalysed transesterification plant with methanol recovery.
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 ## 🛠️ Toolbox
 
@@ -242,7 +228,7 @@ Alkali-catalysed transesterification plant with methanol recovery.
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 ## 🏅 Credentials & Recognition
 
@@ -253,7 +239,7 @@ Alkali-catalysed transesterification plant with methanol recovery.
 - 🥇 **JEE Advanced** All India Rank **20,466** · 2024
 - 🏅 **International and Zonal Excellence Awards** · SOF Olympiads (Science & Mathematics)
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 <div align="center">
 
@@ -268,19 +254,13 @@ Alkali-catalysed transesterification plant with methanol recovery.
 </div>
 <br/><br/>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:22c55e&height=3" alt="" />
 
 ## 🤝 Let's Connect
 
 I'm open to internships in **process engineering, refinery and plant operations, process simulation, and applied ML on plant data.**
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:anantmukherjee.che@gmail.com)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000)](https://www.linkedin.com/in/anant-mukherjee-954b27367/)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio/)
-&nbsp;
-[![Process Portfolio](https://img.shields.io/badge/🏭_Process_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio-process/)
+[**Portfolio**](https://voidsyntax-dev.github.io/portfolio/) &nbsp;·&nbsp; [**Process Portfolio**](https://voidsyntax-dev.github.io/portfolio-process/) &nbsp;·&nbsp; [**Resume**](https://voidsyntax-dev.github.io/portfolio/resume.pdf) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/anant-mukherjee-954b27367/) &nbsp;·&nbsp; [**Email**](mailto:anantmukherjee.che@gmail.com)
 
 <br/>
 
