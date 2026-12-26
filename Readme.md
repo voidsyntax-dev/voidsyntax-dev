@@ -10,8 +10,8 @@
 
 ![](https://img.shields.io/badge/⚗️_Chemical_Engineer-111111?style=for-the-badge&labelColor=0f172a&color=2DD4BF)
 ![](https://img.shields.io/badge/🛢️_Process_Simulation-111111?style=for-the-badge&labelColor=0f172a&color=0ea5e9)
-![](https://img.shields.io/badge/🤖_ML_on_Process_Data-111111?style=for-the-badge&labelColor=0f172a&color=22c55e)
-![](https://img.shields.io/badge/🟢_Open_to_Internships-111111?style=for-the-badge&labelColor=0f172a&color=10B981)
+![](https://img.shields.io/badge/🤖_ML_for_Process_Operations-111111?style=for-the-badge&labelColor=0f172a&color=22c55e)
+![](https://img.shields.io/badge/🟢_Open_to_Internships_2027-111111?style=for-the-badge&labelColor=0f172a&color=10B981)
 
 <br/>
 
@@ -22,9 +22,10 @@
 
 <br/>
 
-[![Email](https://img.shields.io/badge/📧_Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:anantmukherjee.che@gmail.com)
+[![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:anantmukherjee.che@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000)](https://www.linkedin.com/in/anant-mukherjee-954b27367/)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=000)](https://voidsyntax-dev.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/🌐_ML_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio/)
+[![Process Portfolio](https://img.shields.io/badge/🏭_Process_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio-process/)
 [![Resume](https://img.shields.io/badge/📄_Resume-0ea5e9?style=for-the-badge&labelColor=000)](https://voidsyntax-dev.github.io/portfolio/resume.pdf)
 
 </div>
@@ -41,20 +42,31 @@ class AnantMukherjee:
         self.degree     = "B.Tech, Chemical Engineering · NIT Calicut"
         self.grad_year  = 2028
         self.cgpa       = 8.78
-        self.focus      = ["Process Simulation", "Process Optimization",
-                           "Machine Learning on Plant Data", "Sustainable Process Design"]
-        self.internships = ["IOCL (Refinery)", "Jubilant Ingrevia (Chemical Manufacturing)"]
-        self.status     = "🟢 Open to internships in process engineering and applied ML"
+        self.focus      = ["Refinery & Process Simulation", "Heat Integration",
+                           "Soft Sensing", "RL Process Control", "Fault Detection"]
+        self.internships = ["Reliance Industries (Naphtha Cracker)", "IOCL (Refinery)",
+                            "Jubilant Ingrevia (Specialty Chemicals)"]
+        self.status     = "🟢 Open to 2027 internships in process engineering and applied ML"
 
     def mission(self):
         print("Simulate it, measure less, predict more.")
 ```
 
-I'm a chemical engineering undergraduate who works where process simulation meets data. I model refinery and chemical plants in Aspen HYSYS and Aspen Plus, and I build machine learning models on process data: soft sensors for quantities that are hard to measure online, and failure prediction for industrial equipment.
+I'm a chemical engineering undergraduate at NIT Calicut. I build machine learning for process and plant operations, from soft sensors and reinforcement-learning control to fault detection, backed by refinery simulation and Python-built design tools.
 
 ---
 
 ## 🏭 Industry Experience
+
+<div align="center">
+
+### 🔥 Intern, Naphtha Cracker Plant · *Reliance Industries Limited*
+**VMD Site, Vadodara, Gujarat · Dec 2026**
+
+</div>
+
+- Observed how the **mother NCP plant** sets the operating objectives for the naphtha cracker complex, with each downstream olefins unit depending on its feed rate and product quality.
+- Saw how **safety and SOP compliance** are kept central to meeting production targets without compromising plant reliability.
 
 <div align="center">
 
@@ -63,8 +75,8 @@ I'm a chemical engineering undergraduate who works where process simulation meet
 
 </div>
 
-- Analyzed process flow configurations and operating objectives of major refinery units: **Crude Distillation (CDU)**, **Vacuum Distillation (VDU)**, **Hydrocracking**, **Delayed Coking** and **Fluid Catalytic Cracking (FCC)**.
-- Mapped material flow and product stream distribution across refinery units, and assessed their contribution to transportation fuels and value-added petroleum products.
+- Studied the configuration and operating objectives of the **Crude (CDU)**, **Vacuum (VDU)**, **Hydrocracker**, **Delayed Coker** and **FCC** units, and mapped the material flows and product routing between them.
+- Traced how primary distillation and secondary conversion upgrade crude into fuels, linking each stream to the transportation-fuel and product pools.
 
 <div align="center">
 
@@ -73,8 +85,7 @@ I'm a chemical engineering undergraduate who works where process simulation meet
 
 </div>
 
-- Analyzed end-to-end production of aqueous **choline chloride**, covering raw material handling, concentration-based processing, storage and product routing in a continuous plant.
-- Evaluated process considerations for handling **ethylene oxide, trimethylamine and HCl**, and assessed **nitrogen generation and steam boiler utilities** that support plant reliability.
+- Analyzed end-to-end production of aqueous **choline chloride**: raw material handling, concentration-based processing, storage and product routing in a continuous plant.
 
 ---
 
@@ -84,102 +95,150 @@ I'm a chemical engineering undergraduate who works where process simulation meet
 <tr>
 <td width="50%" valign="top">
 
+### 🛢️ Crude & Vacuum Refinery Flowsheet
+
+**Tools:** DWSIM, Pinch Analysis, Python
+
+100 kbpd crude and vacuum unit with an 18-exchanger preheat network.
+
+- **US$17.7M** net saving per year vs no heat recovery, **1.3 yr** payback
+- Heater duty cut **70%** (150 → 45 MW)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Recover or Warn: Plant Supervision
+
+**Tools:** RL (PPO), MPC, XGBoost
+
+Fault-tolerant supervisor for the Tennessee Eastman benchmark plant.
+
+- Avoids **80–97%** of shutdowns (45% with base control)
+- Soft sensor error **1.6–4.9×** lower than the last analyser value
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 Which Crudes Need a Full Assay?
+
+**Tools:** scikit-learn, Refinery LP, Conformal Prediction
+
+Estimates crude yields and sulphur from four quick lab tests (182 assays).
+
+- Picks the best of five crudes **74%** of the time (54% on API alone)
+- Value lost **$0.27** per barrel, vs $0.80
+
+</td>
+<td width="50%" valign="top">
+
 ### 📈 Soft Sensor for Ethylbenzene
 
-**Tools:** Aspen Dynamics, Python, scikit-learn
+**Tools:** Aspen Dynamics, scikit-learn
 
-ML soft sensor estimating ethylbenzene CSTR outlet composition from process measurements.
+Real-time outlet composition estimates from live plant readings, with a time-ordered split.
 
-- Time-ordered 70/30 split to prevent leakage
-- MLP reached **R² = 0.979** on held-out data
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Predictive Maintenance
-
-**Tools:** scikit-learn, Gradient Boosting
-
-Failure classifier built on 10,000 industrial machine records.
-
-- **ROC-AUC 0.974** on a chronological hold-out set
-- Catches **84%** of failures at **95%** precision
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  
-### 🧪 Crude Distillation Unit
-
-**Tools:** Aspen HYSYS
-
-Simulated a 4.5 MMTPA atmospheric crude unit with preheat train, furnace, preflash column and three side draws.
-
-- Closed mass balances to 0.0001%
-- Identified about **56 MW** of heat integration potential
-
-</td>
-<td width="50%" valign="top">
-
-### 🛢️ Biodiesel Production Plant
-
-**Tools:** Aspen Plus
-
-Continuous alkali-catalysed transesterification plant processing 1,050 kg/h of oil.
-
-- Achieved **96.4%** one-pass ester conversion
-- Verified FAME at **99.7 wt%** against EN 14214
+- Ethylbenzene **R² = 0.979**, diethylbenzene **R² = 0.892** on held-out data
+- **7** models compared, Ridge to MLP
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 SkillSetu
+### 🎛️ RL Control of a Van de Vusse CSTR
 
-**Tools:** Next.js, React, PostgreSQL, RAG
+**Tools:** PPO, CasADi + IPOPT, PyTorch
 
-AI career-learning platform mapping careers to skills, with mastery tracking and a RAG-based tutor.
+MPC-guided PPO controller for a jacketed reactor with dead time and disturbances.
 
-- 15+ production-ready modules
-- Adaptive mastery estimation and skill decay
+- Matches nonlinear MPC at **0.6 ms** per decision
+- **0** temperature-limit breaches across all test sets
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 Lunar Lander
+### 🔧 Shell-and-Tube Exchanger Design Tool
 
-**Tools:** Reinforcement Learning, PPO
+**Tools:** Python, Bell–Delaware, TEMA, pytest
 
-PPO agent that lands at the centre of the pad.
+Tested package that sizes heat exchangers, from the command line or in the browser.
 
-- Solves **84%** of 200 evaluation seeds
-- Trained to land centrally, not just land
+- Designed **17** refinery preheat exchangers
+- **205** automated tests, including textbook examples
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☀️ Day-Ahead Solar & Wind Forecasting
+
+**Tools:** LightGBM, pvlib, Quantile Regression
+
+1–24 h forecasts of Belgian solar and wind power from archived ECMWF forecasts.
+
+- Solar error **54%** below clear-sky persistence
+- Beats the grid operator on onshore and offshore wind
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 Biodiesel Production Unit
+
+**Tools:** Aspen Plus V15
+
+Alkali-catalysed transesterification plant with methanol recovery.
+
+- **96.4%** one-pass conversion, **94%** methanol recovery
+- FAME at **99.7 wt%** (EN 14214)
 
 </td>
 </tr>
 </table>
 
+---
+
+## 🚀 More Builds
+
+<div align="center">
+
+| Project | Highlights |
+|---|---|
+| [Predictive Maintenance](https://voidsyntax-dev.github.io/portfolio/#predictive-maintenance) | 11 models on 10,000 records; catches 84% of failures at 95% precision |
+| [Tennessee Eastman Fault Detection](https://voidsyntax-dev.github.io/portfolio-process/#tep) | 20 faults, 52 variables; 98.0% of faulty runs detected at 0.20% false alarms |
+| [SkillSetu](https://voidsyntax-dev.github.io/portfolio/#skillsetu) | Skill-mastery platform: 36 careers, 262 subskills, 2,000+ questions, AI tutor |
+| [MicroLLM](https://voidsyntax-dev.github.io/portfolio/#micro-llm) | 61.5M-parameter GPT-style chat model trained from scratch |
+| [Pressure-Gauge Reader](https://voidsyntax-dev.github.io/portfolio/#gauge-reader) | YOLO11 pose model and homography for leak detection |
+| [Deep-ML Solutions](https://voidsyntax-dev.github.io/portfolio/#deep-ml) | Hand-written ML and linear-algebra implementations |
+| [Lunar Lander](https://github.com/voidsyntax-dev/CSE-Projects/tree/main/Lunar%20Lander) | PPO agent that solves 84% of 200 evaluation seeds |
+
+</div>
+
+---
+
 ## 🛠️ Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,react,nextjs,js,git,github,vscode,linux,postgres,bash&perline=10&theme=dark" alt="Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,sklearn,opencv,ts,nextjs,react,postgres,git,github,vscode,linux,bash&perline=7&theme=dark" alt="Tech Stack"/>
 
 <br/><br/>
 
-![DWSIM](https://img.shields.io/badge/DWSIM-0ea5e9?style=for-the-badge&labelColor=111111)
-![Aspen HYSYS](https://img.shields.io/badge/Aspen_HYSYS-0ea5e9?style=for-the-badge&labelColor=111111)
 ![Aspen Plus](https://img.shields.io/badge/Aspen_Plus-0ea5e9?style=for-the-badge&labelColor=111111)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=111111)
+![Aspen HYSYS](https://img.shields.io/badge/Aspen_HYSYS-0ea5e9?style=for-the-badge&labelColor=111111)
+![Aspen Dynamics](https://img.shields.io/badge/Aspen_Dynamics-0ea5e9?style=for-the-badge&labelColor=111111)
+![DWSIM](https://img.shields.io/badge/DWSIM-0ea5e9?style=for-the-badge&labelColor=111111)
+![Pinch Analysis](https://img.shields.io/badge/Pinch_Analysis-0ea5e9?style=for-the-badge&labelColor=111111)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white&labelColor=111111)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=111111)
+![XGBoost](https://img.shields.io/badge/XGBoost-22c55e?style=for-the-badge&labelColor=111111)
+![LightGBM](https://img.shields.io/badge/LightGBM-22c55e?style=for-the-badge&labelColor=111111)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=111111)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white&labelColor=111111)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=111111)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=111111)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white&labelColor=111111)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=111111)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=111111)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=111111)
 
 </div>
 
@@ -196,19 +255,6 @@ PPO agent that lands at the centre of the pad.
 
 ---
 
-## 💻 Where I Code
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/n9ZRL8u0CF/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/voidsyntaxdev)
-[![TensorTonic](https://img.shields.io/badge/TensorTonic-7C3AED?style=for-the-badge&labelColor=111111)](https://www.tensortonic.com/profile/voidsyntaxdev_01)
-[![DeepML](https://img.shields.io/badge/DeepML-0ea5e9?style=for-the-badge&labelColor=111111)](https://www.deep-ml.com/profile/bpWwWlvTynOSHiPaUaWfWVoBiSb2)
-
-</div>
-
----
-
 <div align="center">
 
 ## 📊 GitHub Stats
@@ -222,15 +268,19 @@ PPO agent that lands at the centre of the pad.
 </div>
 <br/><br/>
 
+---
+
 ## 🤝 Let's Connect
 
-I'm open to internships in **process engineering, refinery and chemical plant operations, process simulation, and applied ML on plant data.**
+I'm open to internships in **process engineering, refinery and plant operations, process simulation, and applied ML on plant data.**
 
-[![Email](https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:anantmukherjee.che@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:anantmukherjee.che@gmail.com)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000)](https://www.linkedin.com/in/anant-mukherjee-954b27367/)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&labelColor=000)](https://voidsyntax-dev.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio/)
+&nbsp;
+[![Process Portfolio](https://img.shields.io/badge/🏭_Process_Portfolio-000000?style=for-the-badge)](https://voidsyntax-dev.github.io/portfolio-process/)
 
 <br/>
 
